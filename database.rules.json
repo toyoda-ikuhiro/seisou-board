@@ -3,7 +3,7 @@
     "boards": {
       "seisou-e13b9c34333709b68ebc": {
         ".read": true,
-        ".write": "auth != null && auth.token.email === 'toyoda.ikuhiro@gmail.com'"
+        ".write": "auth != null && (auth.token.email === 'toyoda.ikuhiro@gmail.com' || auth.token.email === 'k0895872@metro.ed.jp')"
       }
     }
   }
